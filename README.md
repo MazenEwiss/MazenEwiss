@@ -1,9 +1,9 @@
 <!-- Header -->
 <div align="center">
 
-  ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Mazen%20Hatem&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20GSoC%20%2726%20%40%20VideoLAN%20%7C%20LLVM%20%26%20Envoy%20Contributor&descAlignY=55&descColor=8b949e)
+  ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Mazen%20Hatem&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20GSoC%20%2726%20%40%20VideoLAN%20%7C%20LLVM%20and%20Envoy%20Contributor&descAlignY=55&descColor=8b949e)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=GSoC+2026+%40+VideoLAN+(VLC)+-+SIMD+checkasm+%26+vlc_CPU_set();Upstream+contributor+to+LLVM+(4+merged+PRs)+%26+Envoy+Proxy;Building+Spring+Boot+microservices+%26+Flutter+apps;From+VHDL+RISC+silicon+to+cloud+proxies;Cairo-based%2C+globally+contributing)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=GSoC+2026+%40+VideoLAN+(VLC)+-+SIMD+checkasm+and+vlc_CPU_set();Upstream+contributor+to+LLVM+(4+merged+PRs)+and+Envoy+Proxy;Building+Spring+Boot+microservices+and+Flutter+apps;From+VHDL+RISC+silicon+to+cloud+proxies;Cairo-based%2C+globally+contributing)](https://git.io/typing-svg)
 
 <br/>
 
